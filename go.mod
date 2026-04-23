@@ -1,10 +1,10 @@
 module example.com/todo-api
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/ilyakaznacheev/cleanenv v1.5.0
-	github.com/jackc/pgx/v5 v5.8.0
+	github.com/jackc/pgx/v5 v5.9.2
 	github.com/labstack/echo/v4 v4.14.0
 )
 
